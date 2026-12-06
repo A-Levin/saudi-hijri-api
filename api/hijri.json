@@ -1,12 +1,12 @@
 {
   "current": {
-    "day": 25,
+    "day": 26,
     "month": 6,
     "year": 1448,
     "month_name_ar": "جمادى الآخرة",
     "month_name_en": "Jumada al-Thani",
-    "gregorian": "2026-12-05",
-    "updated_at": "2026-12-05T05:51:36.654087"
+    "gregorian": "2026-12-06",
+    "updated_at": "2026-12-06T05:13:44.543674"
   },
   "history": [
     {
@@ -2816,6 +2816,15 @@
       "month_name_en": "Jumada al-Thani",
       "gregorian": "2026-12-05",
       "updated_at": "2026-12-05T05:51:36.654087"
+    },
+    {
+      "day": 26,
+      "month": 6,
+      "year": 1448,
+      "month_name_ar": "جمادى الآخرة",
+      "month_name_en": "Jumada al-Thani",
+      "gregorian": "2026-12-06",
+      "updated_at": "2026-12-06T05:13:44.543674"
     }
   ],
   "source": "spa.gov.sa"
