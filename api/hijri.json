@@ -1,12 +1,12 @@
 {
   "current": {
-    "day": 23,
+    "day": 24,
     "month": 7,
     "year": 1448,
     "month_name_ar": "رجب",
     "month_name_en": "Rajab",
-    "gregorian": "2027-01-01",
-    "updated_at": "2027-01-01T04:51:21.153749"
+    "gregorian": "2027-01-02",
+    "updated_at": "2027-01-02T04:54:51.571483"
   },
   "history": [
     {
@@ -3059,6 +3059,15 @@
       "month_name_en": "Rajab",
       "gregorian": "2027-01-01",
       "updated_at": "2027-01-01T04:51:21.153749"
+    },
+    {
+      "day": 24,
+      "month": 7,
+      "year": 1448,
+      "month_name_ar": "رجب",
+      "month_name_en": "Rajab",
+      "gregorian": "2027-01-02",
+      "updated_at": "2027-01-02T04:54:51.571483"
     }
   ],
   "source": "spa.gov.sa"
